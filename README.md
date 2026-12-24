@@ -1,18 +1,27 @@
-# Halo! 👋 Saya Muhammad Ramdan
-
 <div align="center">
-  <a href="https://ramdanskuy.github.io/My-Portofolio/"><img src="./assets/hero.svg" width="100%" alt="Muhammad Ramdan, Programmer dan AI Enthusiast"></a>
+
+<img src="./assets/ngoding.svg" width="480" alt="Animasi piksel: robot mengetik kode pada malam hujan, di samping rak homeserver" />
+
+# Muhammad Ramdan
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=F6DC4B&center=true&vCenter=true&width=720&lines=Halo%2C+saya+Muhammad+Ramdan!;Mahasiswa+Teknik+Informatika+UIR;Programmer+%7C+AI+Enthusiast+%7C+Homeserver+Builder;Suka+belajar+lewat+praktik+dan+eksperimen" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=A52A43&center=true&vCenter=true&width=720&lines=Halo%2C+saya+Muhammad+Ramdan!;Mahasiswa+Teknik+Informatika+UIR;Programmer+%7C+AI+Enthusiast+%7C+Homeserver+Builder;Suka+belajar+lewat+praktik+dan+eksperimen" alt="Halo, saya Muhammad Ramdan! · Mahasiswa Teknik Informatika UIR · Programmer | AI Enthusiast | Homeserver Builder · Suka belajar lewat praktik dan eksperimen" />
+</picture>
+
 </div>
 
-## 🤖 Ngoding | Automasi | Homeserver
+<br>
 
-<div align="center">
-  <img src="./assets/ngoding.svg" width="560" alt="Animasi piksel: robot mengetik kode pada malam hujan, di samping rak homeserver">
-</div>
+## 💡 About Me
 
-Saya mahasiswa Teknik Informatika Universitas Islam Riau dengan peminatan Kecerdasan Buatan. Saya membangun aplikasi web, menjalankannya di homeserver sendiri, dan sedang merakit **Ramzy AI Assistant**, asisten AI pribadi di Telegram.
+- Mahasiswa Teknik Informatika Universitas Islam Riau, peminatan **Kecerdasan Buatan**
+- Tujuan: membangun solusi teknologi untuk masalah nyata, terutama di bidang **AI Agent**, **Automation**, **IoT**, dan **Infrastruktur Server**
+- Sedang merakit **Ramzy AI Assistant**, asisten AI pribadi di Telegram, dan mengelola homeserver sendiri
+- Anggota Divisi Riset dan Teknologi HIMATIF UIR
+- Suka belajar lewat praktik: bangun, coba, lalu perbaiki
 
----
+<br>
 
 ## 🛠️ Tech Stack
 
