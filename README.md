@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/ngoding.svg" width="480" alt="Animasi piksel: robot mengetik kode pada malam hujan, di samping rak homeserver" />
+<img src="https://media.giphy.com/media/MUlmRFnTQxwJ2/giphy.gif" width="480" alt="Iron Man: helm menutup, lalu matanya menyala" />
 
 # Muhammad Ramdan
 
