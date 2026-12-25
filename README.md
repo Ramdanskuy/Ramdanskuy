@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/MUlmRFnTQxwJ2/giphy.gif" width="480" alt="Iron Man: helm menutup, lalu matanya menyala" />
+<img src="https://media.giphy.com/media/g4sCZhKykg1z2/giphy.gif" width="480" alt="Tony Stark bekerja di depan layar hologram, dengan teks Wake up, daddy's home" />
 
 # Muhammad Ramdan
 
