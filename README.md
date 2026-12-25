@@ -60,6 +60,7 @@
 ### AI
 
 <p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Hermes_Agent-a52a43?style=for-the-badge&logo=telegram&logoColor=white" alt="Hermes Agent" />
   <img src="https://img.shields.io/badge/Gemini_API-1C69FF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
 </p>
