@@ -18,8 +18,6 @@
 - Mahasiswa Teknik Informatika Universitas Islam Riau, peminatan **Kecerdasan Buatan**
 - Tujuan: membangun solusi teknologi untuk masalah nyata, terutama di bidang **AI Agent**, **Automation**, **IoT**, dan **Infrastruktur Server**
 - Sedang merakit **Ramzy AI Assistant**, asisten AI pribadi di Telegram, dan mengelola homeserver sendiri
-- Anggota Divisi Riset dan Teknologi HIMATIF UIR
-- Wakil Ketua Pelaksana sekaligus Web Developer [Milad IT Fest 2026](https://milad-it-fest.vercel.app)
 - Suka belajar lewat praktik: bangun, coba, lalu perbaiki
 
 <br>
